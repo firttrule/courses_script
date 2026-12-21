@@ -1,0 +1,20 @@
+# Ключи и секреты
+.env
+*.key
+
+# Результаты генерации и кэш
+cache/
+out/
+usage.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Редактор и ОС
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
